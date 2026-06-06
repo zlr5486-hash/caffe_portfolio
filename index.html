@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="OAK & BEAN - Хипстерская крафт-кофейня с авторской обжаркой, свежей выпечкой и уютной атмосферой.">
+    <title>OAK & BEAN | Крафт Кофейня</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;1,400&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ===== HEADER ===== -->
+    <header id="header">
+        <div class="container nav-inner">
+            <a href="#" class="logo">OAK <span>&</span> BEAN</a>
+            <nav>
+                <ul class="nav-links" id="nav-links">
+                    <li><a href="#about">О нас</a></li>
+                    <li><a href="#menu">Меню</a></li>
+                    <li><a href="#gallery">Атмосфера</a></li>
+                    <li><a href="#testimonials">Отзывы</a></li>
+                    <li><a href="#contact">Контакты</a></li>
+                </ul>
+            </nav>
+            <div class="burger" id="burger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===== HERO ===== -->
+    <section id="hero">
+        <div class="hero-bg"></div>
+        <div class="container">
+            <div class="hero-content">
+                <h1>Кофе, сваренный <br>с <span>душой</span></h1>
+                <p>Мы выбираем лучшие зерна у проверенных фермеров, сами обжариваем их и готовим идеальный кофе для вашего доброго утра.</p>
+                <div class="hero-actions">
+                    <a href="#menu" class="btn btn-primary">Смотреть меню</a>
+                    <a href="#contact" class="btn btn-secondary">Найти нас</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section id="about" class="section-padding">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image reveal">
+                    <img src="https://images.unsplash.com/photo-1559925393-8be0ec4767c8?auto=format&fit=crop&w=800&q=80" alt="Бариста готовит латте-арт">
+                </div>
+                <div class="about-content reveal" style="transition-delay: 0.2s;">
+                    <p class="section-subtitle">Наша история</p>
+                    <h2>Искусство в каждой чашке</h2>
+                    <p>OAK & BEAN — это не просто кофейня. Это место, где традиционные методы обжарки встречаются с современным взглядом на крафт-культуру. Мы верим, что хороший кофе должен быть честным: понятным по происхождению и безупречным на вкус.</p>
+                    <p>Наша цель — создавать уютное пространство, где вы можете замедлиться, насладиться моментом и почувствовать настоящий вкус спешелти кофе.</p>
+                    
+                    <div class="about-features">
+                        <div class="feature">
+                            <div class="feature-icon">☕</div>
+                            <div>
+                                <h4>Собственная обжарка</h4>
+                                <p style="font-size: 0.9rem; margin:0;">Свежее зерно каждую неделю</p>
+                            </div>
+                        </div>
+                        <div class="feature">
+                            <div class="feature-icon">🥐</div>
+                            <div>
+                                <h4>Свежая выпечка</h4>
+                                <p style="font-size: 0.9rem; margin:0;">Круассаны и десерты с утра</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== MENU ===== -->
+    <section id="menu" class="section-padding">
+        <div class="container">
+            <div class="section-header reveal">
+                <p class="section-subtitle">Избранное</p>
+                <h2 class="section-title">Наше Меню</h2>
+            </div>
+            
+            <div class="menu-grid">
+                <!-- Item 1 -->
+                <div class="menu-item reveal">
+                    <div class="menu-img">
+                        <img src="https://images.unsplash.com/photo-1510591509098-f4fdc6d0ff04?auto=format&fit=crop&w=600&q=80" alt="Эспрессо">
+                    </div>
+                    <div class="menu-info">
+                        <div class="menu-header">
+                            <h3 class="menu-title">Эспрессо</h3>
+                            <span class="menu-price">180 ₽</span>
+                        </div>
+                        <p class="menu-desc">Классический двойной шот из 100% арабики (Эфиопия), плотное тело, ноты темного шоколада и ягод.</p>
+                    </div>
+                </div>
+
+                <!-- Item 2 -->
+                <div class="menu-item reveal" style="transition-delay: 0.1s;">
+                    <div class="menu-img">
+                        <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?auto=format&fit=crop&w=600&q=80" alt="Капучино">
+                    </div>
+                    <div class="menu-info">
+                        <div class="menu-header">
+                            <h3 class="menu-title">Крафт Капучино</h3>
+                            <span class="menu-price">250 ₽</span>
+                        </div>
+                        <p class="menu-desc">Идеальный баланс фермерского молока и мягкого эспрессо. Подается с авторским латте-артом.</p>
+                    </div>
+                </div>
+
+                <!-- Item 3 -->
+                <div class="menu-item reveal" style="transition-delay: 0.2s;">
+                    <div class="menu-img">
+                        <img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?auto=format&fit=crop&w=600&q=80" alt="Фильтр-кофе V60">
+                    </div>
+                    <div class="menu-info">
+                        <div class="menu-header">
+                            <h3 class="menu-title">Пуровер V60</h3>
+                            <span class="menu-price">280 ₽</span>
+                        </div>
+                        <p class="menu-desc">Альтернативный способ заваривания, раскрывающий тонкие цветочные и фруктовые ноты моносортов.</p>
+                    </div>
+                </div>
+
+                <!-- Item 4 -->
+                <div class="menu-item reveal" style="transition-delay: 0.3s;">
+                    <div class="menu-img">
+                        <img src="https://images.unsplash.com/photo-1530610476181-d83430b64dcd?auto=format&fit=crop&w=600&q=80" alt="Миндальный Круассан">
+                    </div>
+                    <div class="menu-info">
+                        <div class="menu-header">
+                            <h3 class="menu-title">Миндальный Круассан</h3>
+                            <span class="menu-price">320 ₽</span>
+                        </div>
+                        <p class="menu-desc">Слоёное тесто на новозеландском масле, нежный франжипан и лепестки обжаренного миндаля.</p>
+                    </div>
+                </div>
+            </div>
+            <div style="text-align: center; margin-top: 50px;" class="reveal">
+                <a href="#" class="btn btn-secondary">Полное меню (PDF)</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== GALLERY ===== -->
+    <section id="gallery" class="section-padding">
+        <div class="container">
+            <div class="section-header reveal">
+                <p class="section-subtitle">Интерьер</p>
+                <h2 class="section-title">Наша Атмосфера</h2>
+            </div>
+            
+            <div class="gallery-grid reveal">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=800&q=80" alt="Интерьер кофейни с растениями">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=800&q=80" alt="Кофейные зерна">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1600093463592-8e36ae95ef56?auto=format&fit=crop&w=800&q=80" alt="Процесс заваривания V60">
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1525648199074-cee30ba79a4a?auto=format&fit=crop&w=800&q=80" alt="Работа бариста">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== TESTIMONIALS ===== -->
+    <section id="testimonials" class="section-padding">
+        <div class="container">
+            <div class="section-header reveal">
+                <p class="section-subtitle">Что говорят гости</p>
+                <h2 class="section-title">Отзывы</h2>
+            </div>
+            
+            <div class="testimonials-grid">
+                <div class="review-card reveal">
+                    <p class="review-text">«Самый вкусный флэт-уайт в городе. Ребята знают толк в обжарке. Интерьер очень располагает к работе с ноутбуком, много зелени и дерева.»</p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar">A</div>
+                        <div class="reviewer-info">
+                            <h5>Анна С.</h5>
+                            <span>Частый гость</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card reveal" style="transition-delay: 0.1s;">
+                    <p class="review-text">«Обожаю их миндальные круассаны и то, как бариста всегда приветливы. Атмосфера невероятная, музыка ненавязчивая. Идеальное место.»</p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar">M</div>
+                        <div class="reviewer-info">
+                            <h5>Максим Д.</h5>
+                            <span>Локал</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="review-card reveal" style="transition-delay: 0.2s;">
+                    <p class="review-text">«Случайно зашёл за кофе с собой, в итоге остался на два часа. Пуровер на Эфиопии был восхитительным. Обязательно вернусь.»</p>
+                    <div class="reviewer">
+                        <div class="reviewer-avatar">E</div>
+                        <div class="reviewer-info">
+                            <h5>Евгений В.</h5>
+                            <span>Кофеман</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section id="contact" class="section-padding">
+        <div class="container">
+            <div class="section-header reveal">
+                <p class="section-subtitle">Ждем в гости</p>
+                <h2 class="section-title">Контакты</h2>
+            </div>
+            
+            <div class="contact-wrapper reveal">
+                <div class="contact-info">
+                    <h3>Заходите на чашку</h3>
+                    
+                    <div class="info-item">
+                        <div class="info-icon">📍</div>
+                        <div class="info-text">
+                            <h4>Адрес</h4>
+                            <p>ул. Крафтовая, 12<br>Творческий квартал, Москва</p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-item">
+                        <div class="info-icon">🕒</div>
+                        <div class="info-text">
+                            <h4>Часы работы</h4>
+                            <p>Пн-Пт: 08:00 - 22:00<br>Сб-Вс: 09:00 - 23:00</p>
+                        </div>
+                    </div>
+                    
+                    <div class="info-item">
+                        <div class="info-icon">📞</div>
+                        <div class="info-text">
+                            <h4>Связь</h4>
+                            <p>+7 (999) 123-45-67<br>hello@oakandbean.ru</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-map">
+                    <!-- Яндекс Карты для стабильной работы -->
+                    <iframe 
+                        src="https://yandex.ru/map-widget/v1/?ll=37.617700%2C55.755863&z=14" 
+                        allowfullscreen="true" 
+                        style="position:relative; width: 100%; height: 100%; min-height: 400px; border: none;"
+                        loading="lazy"> 
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+        <div class="container">
+            <div class="footer-logo">OAK <span>&</span> BEAN</div>
+            <p>&copy; 2024 Крафт-кофейня OAK & BEAN. Все права защищены.</p>
+        </div>
+    </footer>
+
+    <!-- ===== SCRIPTS ===== -->
+    <script>
+        // Header scroll effect
+        const header = document.getElementById('header');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+
+        // Burger menu toggle
+        const burger = document.getElementById('burger');
+        const navLinks = document.getElementById('nav-links');
+        const navItems = document.querySelectorAll('.nav-links a');
+
+        burger.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+            burger.classList.toggle('toggle');
+        });
+
+        // Close menu when clicking a link
+        navItems.forEach(item => {
+            item.addEventListener('click', () => {
+                navLinks.classList.remove('active');
+                burger.classList.remove('toggle');
+            });
+        });
+
+        // Active Link Highlighting
+        const sections = document.querySelectorAll('section');
+        window.addEventListener('scroll', () => {
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+                if (pageYOffset >= (sectionTop - sectionHeight / 3)) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            navItems.forEach(a => {
+                a.classList.remove('active');
+                if (a.getAttribute('href').includes(current)) {
+                    a.classList.add('active');
+                }
+            });
+        });
+
+        // Scroll Reveal Animations
+        const revealElements = document.querySelectorAll('.reveal');
+        const revealOptions = {
+            threshold: 0.1,
+            rootMargin: "0px 0px -50px 0px"
+        };
+
+        const revealOnScroll = new IntersectionObserver(function(entries, observer) {
+            entries.forEach(entry => {
+                if (!entry.isIntersecting) return;
+                entry.target.classList.add('active');
+                observer.unobserve(entry.target);
+            });
+        }, revealOptions);
+
+        revealElements.forEach(el => {
+            revealOnScroll.observe(el);
+        });
+    </script>
+</body>
+</html>
